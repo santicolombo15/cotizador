@@ -62,3 +62,9 @@ button:hover {
   font-size: 18px;
   border-radius: 10px;
 }
+
+input[type="number"] {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
